@@ -17,6 +17,13 @@ export const pages = {
     title: 'What we do, end to end.',
     body: 'Development, physical production, post and finishing, and distribution strategy for India and international markets.',
   },
+  take: {
+    kicker: 'The XY Take',
+    title: 'Our read on the films everyone is talking about.',
+    body: 'Reports and opinions from inside a production house, one take per film.',
+    seoTitle: 'The XY Take — XY Films',
+    description: 'XY Films reports and opinions on the films everyone is talking about, one take per film.',
+  },
   about: {
     kicker: 'About',
     title: 'A production house, not a pipeline.',

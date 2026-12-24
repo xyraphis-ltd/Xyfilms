@@ -5,6 +5,7 @@ import CareersPage from './pages/CareersPage';
 import FanCornerPage from './pages/FanCornerPage';
 import HomePage from './pages/HomePage';
 import InfoPage from './pages/InfoPage';
+import TakePage from './pages/TakePage';
 import TokensPage from './pages/TokensPage';
 
 /** Keeps old `/?page=careers` deep links (from the prototype) working. */
@@ -22,6 +23,7 @@ export default function App() {
         <Route index element={<Home />} />
         <Route path={ROUTES.work} element={<InfoPage pageKey="work" />} />
         <Route path={ROUTES.services} element={<InfoPage pageKey="services" />} />
+        <Route path={ROUTES.take} element={<TakePage />} />
         <Route path={ROUTES.about} element={<InfoPage pageKey="about" />} />
         <Route path={ROUTES.contact} element={<InfoPage pageKey="contact" showContact />} />
         <Route path={ROUTES.careers} element={<CareersPage />} />

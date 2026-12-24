@@ -2,6 +2,7 @@ export const ROUTES = {
   home: '/',
   work: '/work',
   services: '/services',
+  take: '/take',
   about: '/about',
   careers: '/careers',
   contact: '/contact',
@@ -14,9 +15,10 @@ export const primaryNav = [
   { num: '01', label: 'Home', to: ROUTES.home },
   { num: '02', label: 'Select Work', to: ROUTES.work },
   { num: '03', label: 'Services', to: ROUTES.services },
-  { num: '04', label: 'About', to: ROUTES.about },
-  { num: '05', label: 'Careers', to: ROUTES.careers },
-  { num: '06', label: 'Contact', to: ROUTES.contact },
+  { num: '04', label: 'The XY Take', to: ROUTES.take },
+  { num: '05', label: 'About', to: ROUTES.about },
+  { num: '06', label: 'Careers', to: ROUTES.careers },
+  { num: '07', label: 'Contact', to: ROUTES.contact },
 ];
 
 export const divisions = [
